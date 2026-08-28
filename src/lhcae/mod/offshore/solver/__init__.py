@@ -1,0 +1,1 @@
+"""Minimal offshore solver package."""

@@ -1,0 +1,11 @@
+[project]
+name = "offshore-b1-dev-pack"
+version = "0.1.0"
+description = "Minimal runnable development package for offshore B1 output frequency params task."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
